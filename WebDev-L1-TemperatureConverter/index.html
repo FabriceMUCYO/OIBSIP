@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Convert temperatures between Celsius,
+          Fahrenheit and Kelvin with Thermo.">
+
+    <title>Thermo | Temperature Converter</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main Stylesheet -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container navbar">
+
+            <a href="./" class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-temperature-half"></i>
+
+                </div>
+
+                Thermo<span>.</span>
+
+            </a>
+
+            <div class="nav-actions">
+
+                <a href="#history" class="history-link">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                    History
+
+                </a>
+
+                <button id="themeToggle"
+                        class="icon-btn"
+                        aria-label="Switch to dark mode">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <main class="container">
+
+        <!-- INTRODUCTION -->
+
+        <section class="intro">
+
+            <div class="intro-label">
+
+                <span></span>
+
+                TEMPERATURE CONVERTER
+
+            </div>
+
+            <h1>
+
+                Every degree
+                <span>matters.</span>
+
+            </h1>
+
+            <p>
+
+                Convert between Celsius, Fahrenheit and
+                Kelvin in seconds.
+
+            </p>
+
+        </section>
+
+
+        <!-- CONVERTER -->
+
+        <section class="converter-layout">
+
+            <!-- INPUT CARD -->
+
+            <div class="card input-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>Convert temperature</h2>
+
+                        <p>Enter a value and choose your units.</p>
+
+                    </div>
+
+                    <button id="resetBtn"
+                            class="reset-btn"
+                            type="button">
+
+                        <i class="fa-solid fa-arrow-rotate-left"></i>
+
+                        Reset
+
+                    </button>
+
+                </div>
+
+
+                <form id="converterForm" novalidate>
+
+                    <!-- Temperature Input -->
+
+                    <div class="form-group">
+
+                        <label for="temperature">
+                            Temperature
+                        </label>
+
+                        <div class="input-wrapper" id="inputWrapper">
+
+                            <input type="text"
+                                   id="temperature"
+                                   inputmode="decimal"
+                                   placeholder="Enter temperature"
+                                   value="25"
+                                   autocomplete="off"
+                                   maxlength="30"
+                                   aria-describedby="errorMessage">
+
+                            <span id="inputSymbol">°C</span>
+
+                        </div>
+
+                        <p id="errorMessage"
+                           class="error-message"
+                           role="alert">
+                        </p>
+
+                    </div>
+
+
+                    <!-- Unit Selectors -->
+
+                    <div class="units-row">
+
+                        <div class="form-group">
+
+                            <label for="fromUnit">
+                                From
+                            </label>
+
+                            <div class="select-wrapper">
+
+                                <select id="fromUnit">
+
+                                    <option value="C">
+                                        Celsius (°C)
+                                    </option>
+
+                                    <option value="F">
+                                        Fahrenheit (°F)
+                                    </option>
+
+                                    <option value="K">
+                                        Kelvin (K)
+                                    </option>
+
+                                </select>
+
+                                <i class="fa-solid fa-chevron-down"></i>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Swap Button -->
+
+                        <button type="button"
+                                id="swapBtn"
+                                class="swap-btn"
+                                aria-label="Swap temperature units">
+
+                            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+                        </button>
+
+
+                        <div class="form-group">
+
+                            <label for="toUnit">
+                                To
+                            </label>
+
+                            <div class="select-wrapper">
+
+                                <select id="toUnit">
+
+                                    <option value="F">
+                                        Fahrenheit (°F)
+                                    </option>
+
+                                    <option value="C">
+                                        Celsius (°C)
+                                    </option>
+
+                                    <option value="K">
+                                        Kelvin (K)
+                                    </option>
+
+                                </select>
+
+                                <i class="fa-solid fa-chevron-down"></i>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Quick Examples -->
+
+                    <div class="quick-values">
+
+                        <p>Quick examples</p>
+
+                        <div class="quick-buttons">
+
+                            <button type="button"
+                                    class="quick-btn"
+                                    data-value="0">
+
+                                <i class="fa-regular fa-snowflake"></i>
+
+                                0°C
+
+                            </button>
+
+                            <button type="button"
+                                    class="quick-btn"
+                                    data-value="25">
+
+                                <i class="fa-solid fa-cloud-sun"></i>
+
+                                25°C
+
+                            </button>
+
+                            <button type="button"
+                                    class="quick-btn"
+                                    data-value="37">
+
+                                <i class="fa-solid fa-temperature-half"></i>
+
+                                37°C
+
+                            </button>
+
+                            <button type="button"
+                                    class="quick-btn"
+                                    data-value="100">
+
+                                <i class="fa-solid fa-fire-flame-curved"></i>
+
+                                100°C
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Convert Button -->
+
+                    <button type="submit" class="convert-btn">
+
+                        Convert Temperature
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- RESULT CARD -->
+
+            <div class="result-card normal" id="resultCard">
+
+                <div class="result-header">
+
+                    <span>Conversion result</span>
+
+                    <button id="copyBtn"
+                            class="copy-btn"
+                            type="button"
+                            aria-label="Copy conversion result">
+
+                        <i class="fa-regular fa-copy"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div class="result-main">
+
+                    <div class="temperature-icon">
+
+                        <i class="fa-solid fa-cloud-sun"
+                           id="temperatureIcon"></i>
+
+                    </div>
+
+                    <div class="result-value"
+                         aria-live="polite">
+
+                        <span id="resultValue">77</span>
+
+                        <span id="resultSymbol">°F</span>
+
+                    </div>
+
+                    <p id="conversionText">
+                        25°C = 77°F
+                    </p>
+
+                    <div class="temperature-status"
+                         id="temperatureStatus">
+
+                        Mild
+
+                    </div>
+
+                </div>
+
+
+                <!-- Formula -->
+
+                <div class="formula-box">
+
+                    <div class="formula-title">
+
+                        <i class="fa-solid fa-calculator"></i>
+
+                        Conversion formula
+
+                    </div>
+
+                    <p id="formulaText">
+                        °F = (°C × 9/5) + 32
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ALL TEMPERATURE UNITS -->
+
+        <section class="all-units">
+
+            <div class="section-heading">
+
+                <h2>All temperature units</h2>
+
+                <p>
+                    View the same temperature across all three scales.
+                </p>
+
+            </div>
+
+
+            <div class="unit-cards">
+
+                <article class="unit-card">
+
+                    <div class="unit-icon celsius-icon">
+
+                        °C
+
+                    </div>
+
+                    <div>
+
+                        <p>Celsius</p>
+
+                        <h3 id="celsiusValue">25°C</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="unit-card">
+
+                    <div class="unit-icon fahrenheit-icon">
+
+                        °F
+
+                    </div>
+
+                    <div>
+
+                        <p>Fahrenheit</p>
+
+                        <h3 id="fahrenheitValue">77°F</h3>
+
+                    </div>
+
+                </article>
+
+
+                <article class="unit-card">
+
+                    <div class="unit-icon kelvin-icon">
+
+                        K
+
+                    </div>
+
+                    <div>
+
+                        <p>Kelvin</p>
+
+                        <h3 id="kelvinValue">298.15 K</h3>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- HISTORY -->
+
+        <section class="history-section card" id="history">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        Recent conversions
+
+                    </h2>
+
+                    <p>Your last five saved conversions.</p>
+
+                </div>
+
+                <button id="clearHistory"
+                        class="clear-btn"
+                        type="button">
+
+                    <i class="fa-regular fa-trash-can"></i>
+
+                    Clear
+
+                </button>
+
+            </div>
+
+            <div id="historyList" class="history-list">
+
+                <!-- History added by JavaScript -->
+
+            </div>
+
+            <div class="empty-history" id="emptyHistory">
+
+                <div class="empty-icon">
+
+                    <i class="fa-solid fa-clock-rotate-left"></i>
+
+                </div>
+
+                <h3>No conversions yet</h3>
+
+                <p>
+                    Press Convert Temperature to save
+                    your first conversion.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMATION -->
+
+        <section class="info-section">
+
+            <div class="info-icon">
+
+                <i class="fa-solid fa-circle-info"></i>
+
+            </div>
+
+            <div>
+
+                <h3>Did you know?</h3>
+
+                <p>
+                    Absolute zero is the lowest possible
+                    temperature on the conventional Kelvin scale.
+                    It is equivalent to −273.15°C,
+                    −459.67°F or 0 K.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p>
+                © <span id="currentYear">2027</span>
+                Thermo. All rights reserved.
+            </p>
+
+            <p>
+
+                Designed and developed by
+
+                <a href="https://github.com/FabriceMUCYO"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    Fabrice Mucyo
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- NOTIFICATION -->
+
+    <div class="toast" id="toast" role="status">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <span id="toastMessage">Result copied!</span>
+
+    </div>
+
+</body>
+
+</html>
