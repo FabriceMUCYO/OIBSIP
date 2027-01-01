@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Fabrice Mucyo, a software developer based
+          in Kigali, Rwanda. Explore my skills, projects
+          and development journey.">
+
+    <title>Fabrice Mucyo | Software Developer</title>
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main stylesheet -->
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- JavaScript -->
+
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+
+    <header class="header">
+
+        <nav class="navbar container"
+             aria-label="Main navigation">
+
+            <a href="#home" class="logo">
+                Fabrice<span>.</span>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+
+                <li>
+                    <a href="#home" class="nav-link active">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about" class="nav-link">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#skills" class="nav-link">
+                        Skills
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#projects" class="nav-link">
+                        Projects
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact" class="nav-link">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <button class="theme-btn"
+                        id="themeToggle"
+                        aria-label="Switch to dark mode">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <a href="#contact" class="btn primary-btn nav-contact">
+
+                    Let's Talk
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+                <button class="menu-btn"
+                        id="menuBtn"
+                        aria-label="Open navigation"
+                        aria-expanded="false"
+                        aria-controls="navLinks">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO SECTION -->
+
+        <section class="hero" id="home">
+
+            <div class="container hero-container">
+
+                <div class="hero-content">
+
+                    <div class="availability">
+
+                        <span class="status-dot"></span>
+
+                        Open to opportunities
+
+                    </div>
+
+                    <p class="greeting">
+                        Hello, I'm
+                    </p>
+
+                    <h1>
+                        Fabrice
+                        <span>Mucyo.</span>
+                    </h1>
+
+                    <h2>
+                        Software Developer
+                    </h2>
+
+                    <p class="hero-description">
+
+                        I build clean, responsive and
+                        user-friendly web applications that
+                        turn everyday problems into practical
+                        digital solutions.
+
+                    </p>
+
+                    <div class="hero-buttons">
+
+                        <a href="#projects"
+                           class="btn primary-btn">
+
+                            View My Work
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                        <a href="assets/documents/Fabrice-Mucyo-CV.pdf"
+                           class="btn secondary-btn"
+                           id="cvButton"
+                           download>
+
+                            <i class="fa-solid fa-download"></i>
+
+                            Download CV
+
+                        </a>
+
+                    </div>
+
+                    <p id="cvMessage"
+                       class="cv-message"
+                       aria-live="polite">
+                    </p>
+
+                    <div class="hero-socials">
+
+                        <a href="https://github.com/FabriceMUCYO"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="GitHub">
+
+                            <i class="fa-brands fa-github"></i>
+
+                        </a>
+
+                        <a href="https://www.linkedin.com/in/mucyo-fabrice-824885360/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           aria-label="LinkedIn">
+
+                            <i class="fa-brands fa-linkedin-in"></i>
+
+                        </a>
+
+                        <a href="mailto:mucyofabrice9@gmail.com"
+                           aria-label="Email Fabrice">
+
+                            <i class="fa-regular fa-envelope"></i>
+
+                        </a>
+
+                        <span class="social-line"></span>
+
+                        <span class="location">
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            Kigali, Rwanda
+
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Profile Image -->
+
+                <div class="hero-visual">
+
+                    <div class="profile-wrapper">
+
+                        <div class="profile-background">
+
+                            <div class="profile-placeholder"
+                                 id="profilePlaceholder">
+
+                                FM
+
+                            </div>
+
+                            <img id="profileImage"
+                                 alt="Fabrice Mucyo"
+                                 hidden>
+
+                        </div>
+
+                        <div class="floating-card code-card">
+
+                            <div class="floating-icon">
+
+                                <i class="fa-solid fa-code"></i>
+
+                            </div>
+
+                            <div>
+
+                                <strong>Clean Code</strong>
+
+                                <span>Built with purpose</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="floating-card design-card">
+
+                            <div class="floating-icon">
+
+                                <i class="fa-solid fa-layer-group"></i>
+
+                            </div>
+
+                            <div>
+
+                                <strong>Web Design</strong>
+
+                                <span>Simple & responsive</span>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-down">
+
+                <i class="fa-solid fa-arrow-down"></i>
+
+                Scroll to explore
+
+            </a>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about section-padding" id="about">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        01 / ABOUT ME
+                    </span>
+
+                    <h2>
+                        A little about
+                        <span>me.</span>
+                    </h2>
+
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="about-content reveal">
+
+                        <h3>
+                            I enjoy turning ideas into
+                            working digital experiences.
+                        </h3>
+
+                        <p>
+                            I'm Fabrice Mucyo, a software
+                            developer based in Kigali, Rwanda,
+                            with an interest in web development
+                            and user interface design.
+                        </p>
+
+                        <p>
+                            I enjoy learning new technologies
+                            and building applications that
+                            solve practical problems.
+                        </p>
+
+                        <p>
+                            Through my projects and internship
+                            experience, I am developing my skills
+                            in frontend development, backend
+                            programming and creating responsive
+                            digital experiences.
+                        </p>
+
+                        <a href="#contact" class="text-link">
+
+                            Get in touch
+
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="about-cards reveal">
+
+                        <article class="about-card">
+
+                            <div class="icon-box">
+
+                                <i class="fa-solid fa-laptop-code"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4>Web Development</h4>
+
+                                <p>
+                                    Building functional and
+                                    responsive web applications.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="about-card">
+
+                            <div class="icon-box">
+
+                                <i class="fa-solid fa-pen-ruler"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4>UI/UX Design</h4>
+
+                                <p>
+                                    Creating clean interfaces
+                                    with users in mind.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+
+                        <article class="about-card">
+
+                            <div class="icon-box">
+
+                                <i class="fa-solid fa-lightbulb"></i>
+
+                            </div>
+
+                            <div>
+
+                                <h4>Problem Solving</h4>
+
+                                <p>
+                                    Exploring practical solutions
+                                    to everyday challenges.
+                                </p>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+
+        <section class="skills section-padding" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        02 / MY SKILLS
+                    </span>
+
+                    <h2>
+                        My technical
+                        <span>toolbox.</span>
+                    </h2>
+
+                    <p>
+                        Technologies and tools I use or
+                        am currently learning.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-grid">
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-brands fa-html5 html-icon"></i>
+
+                        <h3>HTML5</h3>
+
+                        <p>Web Structure</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-brands fa-css3-alt css-icon"></i>
+
+                        <h3>CSS3</h3>
+
+                        <p>Styling & Layout</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-brands fa-js js-icon"></i>
+
+                        <h3>JavaScript</h3>
+
+                        <p>Interactivity</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-brands fa-react react-icon"></i>
+
+                        <h3>React</h3>
+
+                        <p>Frontend Development</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-brands fa-node-js node-icon"></i>
+
+                        <h3>Node.js</h3>
+
+                        <p>Backend Development</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-solid fa-database database-icon"></i>
+
+                        <h3>Databases</h3>
+
+                        <p>Data Management</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-brands fa-git-alt git-icon"></i>
+
+                        <h3>Git</h3>
+
+                        <p>Version Control</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-brands fa-github"></i>
+
+                        <h3>GitHub</h3>
+
+                        <p>Code Collaboration</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-brands fa-figma figma-icon"></i>
+
+                        <h3>Figma</h3>
+
+                        <p>Interface Design</p>
+
+                    </article>
+
+
+                    <article class="skill-card reveal">
+
+                        <i class="fa-solid fa-code vscode-icon"></i>
+
+                        <h3>VS Code</h3>
+
+                        <p>Development Tools</p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+
+        <section class="projects section-padding" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+
+                    <span class="section-label">
+                        03 / SELECTED WORK
+                    </span>
+
+                    <h2>
+                        Featured
+                        <span>projects.</span>
+                    </h2>
+
+                    <p>
+                        A selection of projects from my
+                        development journey.
+                    </p>
+
+                </div>
+
+
+                <div class="projects-grid">
+
+                    <!-- Project 1 -->
+
+                    <article class="project-card reveal">
+
+                        <div class="project-preview coffee-preview">
+
+                            <div class="preview-browser">
+
+                                <div class="browser-bar">
+
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+
+                                </div>
+
+                                <div class="coffee-mockup">
+
+                                    <small>IMIZI.</small>
+
+                                    <strong>
+                                        Rooted in
+                                        <br>
+                                        Rwanda.
+                                    </strong>
+
+                                    <span>Explore Coffee →</span>
+
+                                    <i class="fa-solid fa-mug-hot"></i>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-category">
+                                LANDING PAGE
+                            </div>
+
+                            <h3>IMIZI Coffee</h3>
+
+                            <p>
+                                A responsive landing page for
+                                a fictional Rwandan coffee brand,
+                                featuring coffee collections,
+                                brand storytelling and a
+                                mobile-friendly layout.
+                            </p>
+
+                            <div class="project-tags">
+
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>Responsive Design</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/FabriceMUCYO/OIBSIP/tree/main/WebDev-L1-LandingPage"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    <i class="fa-brands fa-github"></i>
+
+                                    Source Code
+
+                                </a>
+
+                                <a href="../WebDev-L1-LandingPage/index.html"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    Live Preview
+
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 2 -->
+
+                    <article class="project-card reveal">
+
+                        <div class="project-preview portfolio-preview">
+
+                            <div class="preview-browser">
+
+                                <div class="browser-bar">
+
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+
+                                </div>
+
+                                <div class="portfolio-mockup">
+
+                                    <small>Fabrice.</small>
+
+                                    <strong>
+                                        Hello, I'm
+                                        <br>
+                                        Fabrice.
+                                    </strong>
+
+                                    <span>View My Work →</span>
+
+                                    <div>FM</div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-category">
+                                PERSONAL WEBSITE
+                            </div>
+
+                            <h3>Personal Portfolio</h3>
+
+                            <p>
+                                A modern personal website
+                                showcasing my development
+                                skills, projects and professional
+                                interests with light and dark modes.
+                            </p>
+
+                            <div class="project-tags">
+
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/FabriceMUCYO/OIBSIP/tree/main/WebDev-L1-PersonalPortfolio"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    <i class="fa-brands fa-github"></i>
+
+                                    Source Code
+
+                                </a>
+
+                                <a href="#home">
+
+                                    Live Preview
+
+                                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- Project 3 -->
+
+                    <article class="project-card reveal">
+
+                        <div class="project-preview temperature-preview">
+
+                            <div class="temperature-mockup">
+
+                                <i class="fa-solid fa-temperature-half"></i>
+
+                                <strong>25°C</strong>
+
+                                <span>77°F · 298.15 K</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="project-content">
+
+                            <div class="project-category">
+                                WEB APPLICATION
+                            </div>
+
+                            <h3>Temperature Converter</h3>
+
+                            <p>
+                                An upcoming interactive web
+                                application for converting
+                                temperatures between Celsius,
+                                Fahrenheit and Kelvin.
+                            </p>
+
+                            <div class="project-tags">
+
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+                            <div class="project-links">
+
+                                <a href="https://github.com/FabriceMUCYO/OIBSIP"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+
+                                    <i class="fa-brands fa-github"></i>
+
+                                    Repository
+
+                                </a>
+
+                                <span class="coming-soon">
+                                    Coming Soon
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <div class="github-button reveal">
+
+                    <a href="https://github.com/FabriceMUCYO"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn secondary-btn">
+
+                        <i class="fa-brands fa-github"></i>
+
+                        View More on GitHub
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact section-padding" id="contact">
+
+            <div class="container">
+
+                <div class="contact-box reveal">
+
+                    <span class="section-label">
+                        04 / CONTACT
+                    </span>
+
+                    <h2>
+                        Let's build something
+                        <span>together.</span>
+                    </h2>
+
+                    <p>
+                        Have a project in mind, an opportunity
+                        to discuss or simply want to say hello?
+                        I'd be happy to hear from you.
+                    </p>
+
+                    <a href="mailto:mucyofabrice9@gmail.com"
+                       class="contact-email">
+
+                        mucyofabrice9@gmail.com
+
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+                    </a>
+
+                    <div class="contact-buttons">
+
+                        <a href="mailto:mucyofabrice9@gmail.com"
+                           class="btn primary-btn">
+
+                            <i class="fa-regular fa-paper-plane"></i>
+
+                            Send an Email
+
+                        </a>
+
+                        <a href="https://github.com/FabriceMUCYO"
+                           class="btn secondary-btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+
+                            <i class="fa-brands fa-github"></i>
+
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                    <div class="contact-details">
+
+                        <span>
+                            <i class="fa-regular fa-user"></i>
+                            Fabrice Mucyo
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Kigali, Rwanda
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="#home" class="logo">
+                Fabrice<span>.</span>
+            </a>
+
+            <p>
+                © <span id="currentYear">2027</span>
+                Fabrice Mucyo. All rights reserved.
+            </p>
+
+            <div class="footer-socials">
+
+                <a href="https://github.com/FabriceMUCYO"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="GitHub">
+
+                    <i class="fa-brands fa-github"></i>
+
+                </a>
+
+                <a href="https://www.linkedin.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="LinkedIn">
+
+                    <i class="fa-brands fa-linkedin-in"></i>
+
+                </a>
+
+                <a href="mailto:mucyofabrice9@gmail.com"
+                   aria-label="Email">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- BACK TO TOP -->
+
+    <button class="back-to-top"
+            id="backToTop"
+            aria-label="Back to top">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+</body>
+
+</html>
